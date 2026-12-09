@@ -35,7 +35,6 @@ const imgVector15 = `${assetPathPrefix}/39112.svg`
 const imgRectangle = `${assetPathPrefix}/bb053.svg`
 const imgGroup3 = `${assetPathPrefix}/da84c.svg`
 const imgGroup4 = `${assetPathPrefix}/3c5bd.svg`
-const imgVector17 = `${assetPathPrefix}/ebfb6.svg`
 const imgVector21 = `${assetPathPrefix}/65e9d.svg`
 const imgGroup5 = `${assetPathPrefix}/969e0.svg`
 const imgGroup6 = `${assetPathPrefix}/1f4be.svg`
@@ -430,25 +429,11 @@ export default function App() {
                   data-node-id="1:73"
                 />
                 <p
-                  className="[word-break:break-word] absolute font-sans font-[900] leading-[normal] left-[143.35px] not-italic text-[47.21px] text-white top-[40.18px] whitespace-nowrap"
-                  data-node-id="1:74"
-                >
-                  02
-                </p>
-                <p
                   className="[word-break:break-word] absolute font-sans font-[400] leading-[normal] left-[222.04px] not-italic text-[47.21px] text-white top-[40.18px] tracking-[-2.3605px] whitespace-nowrap"
                   data-node-id="1:75"
                 >
                   Logo Design
                 </p>
-                <div
-                  className="[word-break:break-word] absolute font-sans font-[400] leading-[0] left-[181.14px] not-italic text-[17.712px] text-white top-[110.86px] tracking-[-0.8856px] whitespace-nowrap"
-                  data-node-id="1:76"
-                >
-                  <p className="leading-[93.31999969482422%] mb-0 whitespace-pre">{`02-01           Concept`}</p>
-                  <p className="leading-[93.31999969482422%] mb-0 whitespace-pre">{`02-02          Construction`}</p>
-                  <p className="leading-[93.31999969482422%] whitespace-pre">{`02-03          Versions`}</p>
-                </div>
                 <div
                   className="absolute h-[218.101px] left-[257.63px] overflow-clip top-[269.64px] w-[475.53px]"
                   data-node-id="1:77"
@@ -816,27 +801,6 @@ export default function App() {
                         alt=""
                         className="absolute left-0 max-w-none size-full top-0"
                         src={imgRectangle2}
-                      />
-                    </div>
-                  </div>
-                  <div
-                    className="absolute inset-[0_43.69%_21.64%_56.31%]"
-                    data-node-id="1:131"
-                    data-name="Vector"
-                  >
-                    <div className="absolute inset-[0_-0.07px]">
-                      <img
-                        loading="lazy"
-                        decoding="async"
-                        alt=""
-                        className="block max-w-none size-full"
-                        style={{
-                          borderRight: "1px solid #968c8c",
-                          boxSizing: "content-box",
-                          boxShadow: "none",
-                          opacity: 0.45,
-                        }}
-                        src={imgVector17}
                       />
                     </div>
                   </div>
