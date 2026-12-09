@@ -1,5 +1,9 @@
 {
-  "description": "Rebuild and redesign Figma projects effortlessly, enabling designers to recreate and enhance their designs with ease and precision.",
+  "title": "Edwin Design Studio",
+  "description": "brand identity, visual design and motion graphics with over a decade of experience for Iran's leading brands and institutions.",
+  "openGraph": {
+    "image": "https://edwinghasemi.com/og-image.png"
+  },
   "robots": {
     "index": false
   },
