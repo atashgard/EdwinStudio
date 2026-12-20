@@ -11,6 +11,8 @@ import { ZhavarPage } from "./components/ZhavarPage"
 import { BiomedPage } from "./components/BiomedPage"
 import { PamercPage } from "./components/PamercPage"
 import { IranCapitalPage } from "./components/IranCapitalPage"
+import { QuarkinoPage } from "./components/QuarkinoPage"
+import { MonifaPage } from "./components/MonifaPage"
 import { PricesPage } from "./components/PricesPage"
 const assetPathPrefix = "/assets"
 const imgRectangle1 = `${assetPathPrefix}/344da.webp`
@@ -78,11 +80,15 @@ function currentPage() {
           ? "parmec"
           : hash === "#iran-capital"
             ? "iran-capital"
-            : hash === "#prices"
-              ? "prices"
-              : hash === "#introduction" || hash === "#about"
-                ? "about"
-                : "home"
+            : hash === "#quarkino"
+              ? "quarkino"
+              : hash === "#monifa"
+                ? "monifa"
+                : hash === "#prices"
+                  ? "prices"
+                  : hash === "#introduction" || hash === "#about"
+                    ? "about"
+                    : "home"
 }
 
 export default function App() {
@@ -118,11 +124,15 @@ export default function App() {
               ? "PAMERC — Edwin Design Studio"
               : page === "iran-capital"
                 ? "Iran Capital Market Laws and Regulations — Edwin Design Studio"
-                : page === "prices"
-                  ? "Design Packages — Edwin Design Studio"
-                  : page === "about"
-                    ? "About us — Edwin Design Studio"
-                    : "Edwin Design Studio"
+                : page === "quarkino"
+                  ? "Quarkino — Edwin Design Studio"
+                  : page === "monifa"
+                    ? "Monifa — Edwin Design Studio"
+                    : page === "prices"
+                      ? "Design Packages — Edwin Design Studio"
+                      : page === "about"
+                        ? "About us — Edwin Design Studio"
+                        : "Edwin Design Studio"
     window.scrollTo({ top: 0, behavior: "instant" })
   }, [page])
   useSectionReveal(page)
@@ -183,6 +193,10 @@ export default function App() {
         <PamercPage />
       ) : page === "iran-capital" ? (
         <IranCapitalPage />
+      ) : page === "quarkino" ? (
+        <QuarkinoPage />
+      ) : page === "monifa" ? (
+        <MonifaPage />
       ) : page === "prices" ? (
         <PricesPage />
       ) : (
@@ -836,31 +850,51 @@ export default function App() {
                   className="[word-break:break-word] absolute font-sans font-[700] inset-[69.24%_57.75%_20.18%_30.76%] leading-[0] not-italic text-[14.179px] text-black whitespace-nowrap"
                   data-node-id="1:141"
                 >
-                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">Hex: 000000</p>
-                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">CMYK: 75-68-67-90</p>
-                  <p className="leading-[1.17] text-[12px] font-[400]">RGB: 0-0-0</p>
+                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">
+                    Hex: 000000
+                  </p>
+                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">
+                    CMYK: 75-68-67-90
+                  </p>
+                  <p className="leading-[1.17] text-[12px] font-[400]">
+                    RGB: 0-0-0
+                  </p>
                 </div>
                 <div
                   className="[word-break:break-word] absolute font-sans font-[700] inset-[69.24%_9.95%_20.18%_79.24%] leading-[0] not-italic text-[14.179px] text-black whitespace-nowrap"
                   data-node-id="1:142"
                 >
-                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">Hex: ffffff</p>
-                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">CMYK: 0-0-0-0</p>
-                  <p className="leading-[1.17] text-[12px] font-[400]">RGB: 255-255-255</p>
+                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">
+                    Hex: ffffff
+                  </p>
+                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">
+                    CMYK: 0-0-0-0
+                  </p>
+                  <p className="leading-[1.17] text-[12px] font-[400]">
+                    RGB: 255-255-255
+                  </p>
                 </div>
                 <div
                   className="[word-break:break-word] absolute font-sans font-[700] inset-[89.83%_59.01%_-0.41%_30.76%] leading-[0] not-italic text-[14.179px] text-black whitespace-nowrap"
                   data-node-id="1:143"
                 >
-                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">Hex: 231f20</p>
-                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">CMYK: 0-0-0-100</p>
-                  <p className="leading-[1.17] text-[12px] font-[400]">RGB: 0-0-0</p>
+                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">
+                    Hex: 231f20
+                  </p>
+                  <p className="leading-[1.17] mb-0 text-[12px] font-[400]">
+                    CMYK: 0-0-0-100
+                  </p>
+                  <p className="leading-[1.17] text-[12px] font-[400]">
+                    RGB: 0-0-0
+                  </p>
                 </div>
                 <div
                   className="[word-break:break-word] absolute font-sans font-[700] inset-[69.24%_36.95%_22.88%_54.94%] leading-[0] not-italic text-[14.179px] text-black whitespace-nowrap"
                   data-node-id="1:144"
                 >
-                  <p className="leading-[1.309] mb-0 text-[12px] font-[400]">White</p>
+                  <p className="leading-[1.309] mb-0 text-[12px] font-[400]">
+                    White
+                  </p>
                   <p className="leading-[1.309] text-[12px] font-[400]">{`Digital & Print`}</p>
                 </div>
                 <p
