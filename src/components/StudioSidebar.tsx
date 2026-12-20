@@ -191,7 +191,7 @@ export type StudioDetail = {
   title: string
   description: string
   image?: string
-  page?: "taban" | "zhavar" | "46biomed" | "parmec" | "iran-capital" | "quarkino" | "monifa"
+  page?: "taban" | "zhavar" | "46biomed" | "parmec" | "iran-capital" | "quarkino" | "monifa" | "paysa"
 }
 
 const projects: StudioDetail[] = [
@@ -238,6 +238,12 @@ const projects: StudioDetail[] = [
     description: "Visual identity design",
     image: "/assets/b8fb5.webp",
     page: "monifa",
+  },
+  {
+    title: "PAYSA",
+    description: "Logo design and visual identity design",
+    image: "/assets/9418b.webp",
+    page: "paysa",
   },
 ]
 

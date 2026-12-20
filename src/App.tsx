@@ -13,6 +13,7 @@ import { PamercPage } from "./components/PamercPage"
 import { IranCapitalPage } from "./components/IranCapitalPage"
 import { QuarkinoPage } from "./components/QuarkinoPage"
 import { MonifaPage } from "./components/MonifaPage"
+import { PaysaPage } from "./components/PaysaPage"
 import { PricesPage } from "./components/PricesPage"
 const assetPathPrefix = "/assets"
 const imgRectangle1 = `${assetPathPrefix}/344da.webp`
@@ -84,11 +85,13 @@ function currentPage() {
               ? "quarkino"
               : hash === "#monifa"
                 ? "monifa"
-                : hash === "#prices"
-                  ? "prices"
-                  : hash === "#introduction" || hash === "#about"
-                    ? "about"
-                    : "home"
+                : hash === "#paysa"
+                  ? "paysa"
+                  : hash === "#prices"
+                    ? "prices"
+                    : hash === "#introduction" || hash === "#about"
+                      ? "about"
+                      : "home"
 }
 
 export default function App() {
@@ -128,11 +131,13 @@ export default function App() {
                   ? "Quarkino — Edwin Design Studio"
                   : page === "monifa"
                     ? "Monifa — Edwin Design Studio"
-                    : page === "prices"
-                      ? "Design Packages — Edwin Design Studio"
-                      : page === "about"
-                        ? "About us — Edwin Design Studio"
-                        : "Edwin Design Studio"
+                    : page === "paysa"
+                      ? "PAYSA — Edwin Design Studio"
+                      : page === "prices"
+                        ? "Design Packages — Edwin Design Studio"
+                        : page === "about"
+                          ? "About us — Edwin Design Studio"
+                          : "Edwin Design Studio"
     window.scrollTo({ top: 0, behavior: "instant" })
   }, [page])
   useSectionReveal(page)
@@ -197,6 +202,8 @@ export default function App() {
         <QuarkinoPage />
       ) : page === "monifa" ? (
         <MonifaPage />
+      ) : page === "paysa" ? (
+        <PaysaPage />
       ) : page === "prices" ? (
         <PricesPage />
       ) : (
